@@ -1,0 +1,32 @@
+{
+  "name": "ai-retail-assistant",
+  "version": "2.0.0",
+  "description": "Advanced AI Retail Assistant based on Telegram with Google Sheets storage",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "retail",
+    "ai",
+    "google-sheets",
+    "groq",
+    "pos",
+    "cashier"
+  ],
+  "author": "AI Retail Assistant",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.65.1",
+    "googleapis": "^134.0.0",
+    "dotenv": "^16.4.5",
+    "groq-sdk": "^0.3.3",
+    "string-similarity": "^4.0.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
